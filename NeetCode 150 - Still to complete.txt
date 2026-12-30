@@ -51,7 +51,6 @@
 	34 - Subsets II
 	35 - Generate Parentheses
 	36 - Palindrome Partitioning
-	37 - Letter Combinations of a Phone Number
 	38 - N Queens
 
 11. Graphs
