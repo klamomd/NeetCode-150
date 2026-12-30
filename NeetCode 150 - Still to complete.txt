@@ -97,7 +97,6 @@
 
 17. Math & Geometry
 	69 - Happy Number
-	70 - Plus One
 	71 - Pow(x, n)
 	72 - Multiply Strings
 	73 - Detect Squares
