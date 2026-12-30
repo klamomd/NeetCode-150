@@ -1,0 +1,108 @@
+1. Arrays & Hashing
+	01 - Valid Sudoku
+
+2. Two Pointers
+	02 - Two Sum II Input Array Is Sorted
+	03 - Trapping Rain Water
+
+3. Sliding Window
+	04 - Permutation in String
+	05 - Sliding Window Maximum
+
+4. Stack
+	06 - Min Stack
+	07 - Evaluate Reverse Polish Notation
+	08 - Daily Temperatures
+	09 - Car Fleet
+	10 - Largest Rectangle in Histogram
+
+5. Binary Search
+	11 - Binary Search
+	12 - Search a 2D Matrix
+	13 - Koko Eating Bananas
+	14 - Time Based Key Value Store
+	15 - Median of Two Sorted Arrays
+
+6. Linked List
+	16 - Copy List With Random Pointer
+	17 - Add Two Numbers
+	18 - Find the Duplicate Number
+	19 - LRU Cache
+	20 - Reverse Nodes in K Group
+
+7. Trees
+	21 - Diameter of Binary Tree
+	22 - Balanced Binary Tree
+	23 - Binary Tree Right Side View
+	24 - Count Good Nodes in Binary Tree
+
+8. Heap / Priority Queue
+	25 - Kth Largest Element in a Stream
+	26 - Last Stone Weight
+	27 - K Closest Points to Origin
+	28 - Kth Largest Element in an Array
+	29 - Task Scheduler
+	30 - Design Twitter
+
+9. Backtracking
+	31 - Subsets
+	32 - Combination Sum II
+	33 - Permutations
+	34 - Subsets II
+	35 - Generate Parentheses
+	36 - Palindrome Partitioning
+	37 - Letter Combinations of a Phone Number
+	38 - N Queens
+
+11. Graphs
+	39 - Max Area of Island
+	40 - Walls and Gates
+	41 - Rotting Oranges
+	42 - Surrounded Regions
+	43 - Course Schedule II
+	44 - Redundant Connection
+	45 - Word Ladder
+
+12. Advanced Graphs
+	46 - Network Delay Time
+	47 - Reconstruct Itinerary
+	48 - Min Cost to Connect All Points
+	49 - Swim in Rising Water
+	50 - Cheapest Flights Within K Stops
+
+13. 1-D Dynamic Programming
+	51 - Min Cost Climbing Stairs
+	52 - Partition Equal Subset Sum
+
+14. 2-D Dynamic Programming
+	53 - Best Time to Buy and Sell Stock with Cooldown
+	54 - Coin Change II
+	55 - Target Sum
+	56 - Interleaving String
+	57 - Longest Increasing Path in a Matrix
+	58 - Distinct Subsequences
+	59 - Edit Distance
+	60 - Burst Balloons
+	61 - Regular Expression Matching
+
+15. Greedy
+	62 - Jump Game II
+	63 - Gas Station
+	64 - Hand of Straights
+	65 - Merge Triplets to Form Target Triplet
+	66 - Partition Labels
+	67 - Valid Parenthesis String
+
+16. Intervals
+	68 - Minimum Interval to Include Each Query
+
+17. Math & Geometry
+	69 - Happy Number
+	70 - Plus One
+	71 - Pow(x, n)
+	72 - Multiply Strings
+	73 - Detect Squares
+	
+18. Bit Manipulation
+	74 - Single Number
+	75 - Reverse Integer
