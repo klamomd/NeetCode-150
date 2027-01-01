@@ -17,7 +17,6 @@
 	10 - Largest Rectangle in Histogram
 
 5. Binary Search
-	12 - Search a 2D Matrix
 	13 - Koko Eating Bananas
 	14 - Time Based Key Value Store
 	15 - Median of Two Sorted Arrays
