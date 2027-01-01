@@ -30,7 +30,6 @@
 
 7. Trees
 	21 - Diameter of Binary Tree
-	22 - Balanced Binary Tree
 	23 - Binary Tree Right Side View
 	24 - Count Good Nodes in Binary Tree
 
