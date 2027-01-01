@@ -94,7 +94,6 @@
 	68 - Minimum Interval to Include Each Query
 
 17. Math & Geometry
-	69 - Happy Number
 	71 - Pow(x, n)
 	72 - Multiply Strings
 	73 - Detect Squares
