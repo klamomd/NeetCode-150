@@ -55,7 +55,6 @@
 	40 - Walls and Gates
 	41 - Rotting Oranges
 	42 - Surrounded Regions
-	43 - Course Schedule II
 	44 - Redundant Connection
 	45 - Word Ladder
 
